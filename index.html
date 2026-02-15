@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulse Sequencer Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="studio">
+    <header>
+      <h1>Pulse Sequencer Studio</h1>
+      <p>Build rhythmic patterns with a browser-native step sequencer powered by Web Audio API.</p>
+    </header>
+
+    <section class="topbar">
+      <label>Tempo
+        <input id="tempo" type="range" min="72" max="180" value="116">
+        <span id="tempoValue">116 BPM</span>
+      </label>
+      <div class="buttons">
+        <button id="start">Start</button>
+        <button id="stop">Stop</button>
+        <button id="random">Randomize</button>
+        <button id="clear">Clear</button>
+      </div>
+    </section>
+
+    <section id="sequencer" aria-label="Sequencer grid"></section>
+
+    <footer>
+      <small>Tip: your pattern is autosaved in localStorage.</small>
+      <small id="status">Stopped</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
